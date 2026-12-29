@@ -1,0 +1,16 @@
+# Compiled binaries & third-party embedded zips
+*.exe
+*.dll
+bp.zip
+xt.zip
+release/
+outputs/
+local_models/
+
+# User configs, logs & backups
+*.log
+*.bak*
+*.tmp
+translator_config*.json
+recent_projects*.json
+translation_cache*.json
